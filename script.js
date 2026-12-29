@@ -1,5 +1,5 @@
 /* ===== මෙතන රහස් වචනය වෙනස් කරන්න ===== */
-const PASSWORD='YOUR_SECRET_PASSWORD';
+const PASSWORD='2026.11.30';
 const $=s=>document.querySelector(s), pick=a=>a[Math.random()*a.length|0];
 
 /* ===== කතා පොත ===== */
