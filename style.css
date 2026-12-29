@@ -34,3 +34,26 @@ nav{position:sticky;top:0;z-index:5;display:flex;overflow-x:auto;gap:18px;paddin
 .rv{opacity:0;transform:translateY(30px);transition:.9s}.rv.in{opacity:1;transform:none}
 #book p{white-space:pre-line}h2{text-shadow:0 0 16px var(--pink)}
 #end{padding-bottom:140px}#player{opacity:.92}#vol{width:60px}
+
+/* ===== අලුත් පෙනුම ===== */
+body{background:radial-gradient(circle at 20% 10%,#ff6f9f55,transparent 40%),radial-gradient(circle at 85% 45%,#e8c47333,transparent 35%),radial-gradient(circle at 15% 85%,#a93cff33,transparent 40%),linear-gradient(170deg,#1f0313,#6d0c2c 50%,#2a0620) fixed}
+h1{background:linear-gradient(90deg,#fff1c4,#e8c473,#ff9bbd,#fff1c4);background-size:300%;-webkit-background-clip:text;background-clip:text;color:transparent;text-shadow:none;filter:drop-shadow(0 0 14px #ff6f9faa);animation:shine 6s linear infinite}@keyframes shine{to{background-position:300%}}
+h2{font-size:1.6rem}h2::after{content:"── ❦ ──";display:block;font-size:1rem;color:var(--pink)}
+#lock{display:flex;flex-direction:column;justify-content:center;align-items:center}
+#home{min-height:88vh;display:flex;flex-direction:column;justify-content:center}
+#home .lead,#end .lead{background:#ffffff12;border:1px solid #e8c47366;border-radius:28px;padding:20px;box-shadow:0 0 30px #ff6f9f33}
+nav{margin:8px;border-radius:40px;border:1px solid #e8c47366;top:8px;scrollbar-width:none}
+.gal{gap:22px 14px;padding:6px}
+.gal button{background:#fffaf3;border-radius:8px;padding:8px 8px 0;box-shadow:0 12px 30px #0009,0 0 22px #ff6f9f55;transform:rotate(-3deg)}
+.gal button:nth-child(even){transform:rotate(3deg)}.gal button:hover,.gal button:active{transform:rotate(0) scale(1.05)}
+.gal button::after{content:"♥ අපේ මතක ♥";display:block;color:#8f0f35;font:700 .85rem 'Noto Serif Sinhala',serif;padding:8px 0}
+.gal img{border-radius:4px}
+.card{background:linear-gradient(145deg,#ffffff26,#ff6f9f14);box-shadow:0 10px 30px #0006}
+#book,.paper{background:linear-gradient(135deg,#fffaf0,#fbe9d2);outline:1px solid #e8c473;outline-offset:-9px}
+.garden{border:2px solid var(--gold);box-shadow:0 0 35px #ff6f9f66}
+
+/* ===== Album ===== */
+#slide{max-width:520px;margin:0 auto 24px;border:2px solid var(--gold);border-radius:24px;overflow:hidden;box-shadow:0 0 35px #ff6f9f88;background:#2b0618}
+#slide img{width:100%;aspect-ratio:1;object-fit:cover;display:block}#slide figcaption{padding:10px;color:var(--gold)}
+#slide.go img{animation:fade 1.2s}@keyframes fade{from{opacity:0;transform:scale(1.12)}}
+#album img{aspect-ratio:1}
